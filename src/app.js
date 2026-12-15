@@ -108,7 +108,7 @@ function populateFilters() {
   if (collectionFilter) {
     const collections = [...new Set(photos.map((photo) => photo.collection))];
     collectionFilter.options[0].textContent = `All frames · ${photos.length}`;
-    const labels = { fujifilm: "Fujifilm", "archive-1": "Added photographs", motion: "Motion", "motion-fuji": "Fuji motion" };
+    const labels = { fujifilm: "Fujifilm", "archive-1": "Added photographs", "bangkok-singapore": "Bangkok & Singapore", motion: "Motion", "motion-fuji": "Fuji motion" };
     collectionFilter.insertAdjacentHTML("beforeend", collections.map((collection) => {
       const count = photos.filter((photo) => photo.collection === collection).length;
       return `<option value="${collection}">${labels[collection] || collection} · ${count}</option>`;
